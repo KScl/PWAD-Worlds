@@ -15,11 +15,8 @@ __pycache__
 
 # Exclude games and data for games that are part of core
 # (these are included in the ap_gen_tool repository)
-/games/chex_quest.json
-/games/doom.json
-/games/doom2.json
-/games/heretic.json
-/data/chex.data.json
+/games/core
+/games/beta
 /data/doom.data.json
 /data/doom2.data.json
 /data/heretic.data.json
