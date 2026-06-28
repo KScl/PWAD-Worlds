@@ -8,6 +8,7 @@
 
     "iwad": "PLUTONIA.WAD",
     "optional_wads": "plutmidi.wad",
+    "included_wads": "extra_wads/plutonia/PlutoniaExtras.wad",
 
     "episodes": [
         {
@@ -72,6 +73,10 @@
             {"name": "Capacity Upgrades"},
             {"name": "Custom Ammo Capacity"}
         ]
+    },
+
+    "game_info":{
+        "pausepic":"TITLEPIC"
     },
     
     "map_tweaks":{
@@ -250,7 +255,7 @@
         },
         "episodes":[
             {
-                "background_image": "INTERPIC",
+                "background_image": "PLUTBG1",
                 "maps":[
                     { "y":  15, "map_name": {"graphic": "CWILV00"} },
                     { "y":  32, "map_name": {"graphic": "CWILV01"} },
@@ -266,7 +271,7 @@
                 ]
             },
             {
-                "background_image": "INTERPIC",
+                "background_image": "PLUTBG2",
                 "maps":[
                     { "y":  15, "map_name": {"graphic": "CWILV11"} },
                     { "y":  36, "map_name": {"graphic": "CWILV12"} },
@@ -281,7 +286,7 @@
             },
             {
                 "defaults": "e3",
-                "background_image": "INTERPIC",
+                "background_image": "PLUTBG3",
                 "maps":[
                     { "y":  15, "map_name": {"graphic": "CWILV20"} },
                     { "y":  33, "map_name": {"graphic": "CWILV21"}, "keys": {"x": 1}, "checks":{"x": 8} },
