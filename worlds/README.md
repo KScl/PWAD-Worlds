@@ -1,14 +1,16 @@
-## World List
+# Overall World List
 
-### IWADs
+Worlds that are listed here have fully complete logic and should thus be generally safe to include in multiworlds. I would recommend spending a little time in Practice Mode first before jumping into a new game, though!
 
-- `chexquest3.apworld`: Chex Quest Trilogy - [WAD download link](https://melodic-spaceship.neocities.org/chex3v/)
-  - Runs via Chex Quest 3 Vanilla Edition, the backport of the officially sanctioned Chex Quest 3 to vanilla Doom
-  - No location names
+Worlds are sorted into folders by author.
 
-### PWADs
+## GrendelKeeper
 
-- `doom2_strain.apworld`: S.T.R.A.I.N. - [WAD download link (idgames)](https://www.doomworld.com/idgames/levels/doom2/megawads/strain)
-  - Essentially feature complete
-- `doom2_zone300.apworld`: Zone 300 - [WAD download link (idgames)](https://www.doomworld.com/idgames/levels/doom2/megawads/zone300)
-  - No location names, uses basic (built-in) level select
+- `final_doom_plutonia.apworld` - **Final DOOM (The Plutonia Experiment)**
+
+## Kaito Sinclaire
+
+- `chexquest3.apworld` - **Chex Quest Trilogy**
+- `doom2_strain.apworld` - **S.T.R.A.I.N.**
+- `doom2_zone300.apworld` - **Zone 300**
+

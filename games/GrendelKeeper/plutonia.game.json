@@ -1,0 +1,307 @@
+{
+    "full_name": "Final DOOM (The Plutonia Experiment)",
+    "short_name": "plutonia",
+    "ap_name": "Final DOOM (Plutonia)",
+    "ap_world_name": "final_doom_plutonia",
+    "ap_class_name": "FinalDoomPlutonia",
+    "authors": "GrendelKeeper",
+
+    "iwad": "PLUTONIA.WAD",
+    "optional_wads": "plutmidi.wad",
+
+    "episodes": [
+        {
+            "name": "Earth", "maps": [
+                {"lump": "MAP01", "name": "Congo (MAP01)"},
+                {"lump": "MAP02", "name": "Well of Souls (MAP02)"},
+                {"lump": "MAP03", "name": "Aztec (MAP03)"},
+                {"lump": "MAP04", "name": "Caged (MAP04)"},
+                {"lump": "MAP05", "name": "Ghost Town (MAP05)"},
+                {"lump": "MAP06", "name": "Baron's Lair (MAP06)"},
+                {"lump": "MAP07", "name": "Caughtyard (MAP07)"},
+                {"lump": "MAP08", "name": "Realm (MAP08)"},
+                {"lump": "MAP09", "name": "Abattoire (MAP09)"},
+                {"lump": "MAP10", "name": "Onslaught (MAP10)"},
+                {"lump": "MAP11", "name": "Hunted (MAP11)"}            
+            ]
+        },
+        {
+            "name": "Hell", "maps": [
+                {"lump": "MAP12", "name": "Speed (MAP12)"},
+                {"lump": "MAP13", "name": "The Crypt (MAP13)"},
+                {"lump": "MAP14", "name": "Genesis (MAP14)"},
+                {"lump": "MAP15", "name": "The Twilight (MAP15)"},
+                {"lump": "MAP16", "name": "The Omen (MAP16)"},
+                {"lump": "MAP17", "name": "Compound (MAP17)"},
+                {"lump": "MAP18", "name": "Neurosphere (MAP18)"},
+                {"lump": "MAP19", "name": "NME (MAP19)"},
+                {"lump": "MAP20", "name": "The Death Domain (MAP20)"}                
+            ]
+        },
+        {
+            "name": "Devil Hive", "maps": [
+                {"lump": "MAP21", "name": "Slayer (MAP21)"},
+                {"lump": "MAP22", "name": "Impossible Mission (MAP22)"},
+                {"lump": "MAP23", "name": "Tombstone (MAP23)"},
+                {"lump": "MAP24", "name": "The Final Frontier (MAP24)"},
+                {"lump": "MAP25", "name": "The Temple of Darkness (MAP25)"},
+                {"lump": "MAP26", "name": "Bunker (MAP26)"},
+                {"lump": "MAP27", "name": "Anti-Christ (MAP27)"},
+                {"lump": "MAP28", "name": "The Sewers (MAP28)"},
+                {"lump": "MAP29", "name": "Odyssey of Noises (MAP29)"},
+                {"lump": "MAP30", "name": "The Gateway of Hell (MAP30)"}                
+            ]
+        },
+        {
+            "name": "Secret Levels", "minor": true, "default": false, "maps": [
+                {"lump": "MAP31", "name": "Cyberden (MAP31)"},
+                {"lump": "MAP32", "name": "Go 2 It (MAP32)"}                
+            ]
+        }
+    ],
+		
+    "world_info":{
+        "description":[
+            "The Plutonia Experiment is one of the two halves of Final DOOM, made by Dario and Milo Casali",
+            "and released by id Software in 1996."
+        ],
+        "world_options":[
+            {"name": "Difficulty", "preset": "Doom"},
+            {"name": "Start with Maps"},
+            {"name": "Invis as Trap"},
+            {"name": "Capacity Upgrades"},
+            {"name": "Custom Ammo Capacity"}
+        ]
+    },
+    
+    "map_tweaks":{
+        "MAP02":{
+            // The hub teleporter needs to be in a reachable position
+            "hub":{"x":320, "y":-160, "angle":180}
+        },
+        "MAP04":{
+            // The hub teleporter needs to be in a reachable position
+            "hub":{"x":-128, "y":0, "angle":90},
+            // A teleporter from the blue area leads to a hell noble closet in the yellow area
+            "linedefs":{
+                // Place a switch to allow opening the closet from inside and still allow the noble to teleport normally
+                "287":{"special":112, "tag":2}
+            },
+            "sidedefs":{
+                // Switch texture so the player would know
+                "413":{"middle":"SW1BRCOM", "x":16}
+            }
+        },
+        "MAP05":{
+            // Turn the megasphere pillar base into a teleporter back to the starting area
+            "things":{
+                "107":{"type":14, "angle":225, "x":3536, "y":-2032} //Deathmatch Start -> Teleport Landing
+            },
+            "sectors":{
+                "9":{"tag":10}
+            },
+            "linedefs":{
+                "351":{"special":97, "tag":10},
+                "352":{"special":97, "tag":10}
+            }
+        },
+        "MAP06":{
+            // Inside of the red door area shouldn't require the blue key
+            "linedefs":{
+                "283":{"special": 28}
+            }
+        },
+        "MAP08":{
+            "linedefs":{
+                // Activate the 2 lifts from topside to allow going back to the hub
+                "187":{"special": 88, "tag": 2},
+                "188":{"special": 88, "tag": 2},
+                // Blue door is the only way out of the blue key area, no checks behind it
+                "1055":{"special": 31},
+                "1056":{"special": 31}
+            },
+            "sidedefs":{
+                // Blue door side textures
+                "1542":{"middle": "LITE5"},
+                "1543":{"middle": "LITE5"}
+            },
+            // The hub teleporter needs to be in a reachable position
+            "hub":{"x":192, "y":-896}
+        },
+        "MAP13":{
+            // Make it possible to reopen the door back to the hub after the yellow key ambush
+            "linedefs":{
+                "155":{"special": 86, "tag": 1},
+                "156":{"special": 86, "tag": 1},
+                "157":{"special": 86, "tag": 1},
+                "158":{"special": 86, "tag": 1},
+                "159":{"special": 86, "tag": 1},
+                "160":{"special": 86, "tag": 1},
+                "161":{"special": 86, "tag": 1},
+                "162":{"special": 86, "tag": 1},
+                "171":{"special": 86, "tag": 1},
+                "172":{"special": 86, "tag": 1},
+                "173":{"special": 86, "tag": 1},
+                "174":{"special": 86, "tag": 1},
+                "175":{"special": 86, "tag": 1},
+                "176":{"special": 86, "tag": 1},
+                "177":{"special": 86, "tag": 1},
+                "178":{"special": 86, "tag": 1}
+            }
+        },
+        "MAP15":{
+            // The hub teleporter needs to be in a reachable position
+            "hub":{"x":289, "y":-351, "angle":180}
+        },
+        "MAP18":{
+            // Don't randomize an arch-vile to make sure the player can vile jump to the exit platform with pro or extreme tricks enabled
+            "things":{
+                "83":{"dont_randomize": true}
+            }
+        },
+        "MAP21":{
+            // Requiring the player to play through most of the level before getting back would be unreasonable for an episode opener
+            // Raise the initial platforms to allow going back to the hub immediately and turn the middle pillar into a lift
+            "sectors":{
+                "12":{"floor": 80, "tag": 16},
+                "11":{"floor": 64}
+            },
+            "linedefs":{
+                "137":{"special": 62, "tag": 16},
+                "138":{"special": 62, "tag": 16},
+                "139":{"special": 62, "tag": 16},
+                "140":{"special": 62, "tag": 16}
+            },
+            "sidedefs":{
+                // Textures for the lift pillar
+                "198":{"lower": "SUPPORT3"},
+                "199":{"lower": "SUPPORT3"},
+                "200":{"lower": "SUPPORT3"},
+                "201":{"lower": "SUPPORT3"}
+            }
+        },
+        "MAP22":{
+            "linedefs":{
+                // Turn the lowering floor in the beginning into a repeatable lift
+                "34":{"special": 88, "tag": 1},
+                "32":{"special": 62, "tag": 1},
+                "44":{"special": 62, "tag": 1},
+                "45":{"special": 62, "tag": 1},
+                // Make it possible to exit the blue area without the keycard
+                "130":{"special": 117},
+                "143":{"special": 117}
+            },
+            "sidedefs":{
+                // Blue door side textures
+                "433":{"middle": "DOORSTOP"},
+                "442":{"middle": "DOORSTOP"},
+                "451":{"middle": "DOORSTOP"},
+                "459":{"middle": "DOORSTOP"}
+            }
+        },
+        "MAP25":{
+            // Turn the teleport pad in the final area into a teleporter back to the starting area
+            "things":{
+                "55":{"type":14, "angle":315, "x":-951, "y":30} //Deathmatch Start -> Teleport Landing
+            },
+            "sectors":{
+                "2":{"tag":35}
+            },
+            "linedefs":{
+                "934":{"special":97, "tag":35},
+                "935":{"special":97, "tag":35},
+                "936":{"special":97, "tag":35},
+                "937":{"special":97, "tag":35}
+            }
+        },
+        "MAP30":{
+            // Don't randomize the initial Megasphere to make the Icon fight easier
+            "things":{
+                "9":{"dont_randomize": true}
+            }
+        },
+        "MAP31":{
+            // The level has no regular exit. Turn the secret exit into a normal one
+            "linedefs":{
+                "1109":{"special":52},
+                "1110":{"special":52},
+                "1111":{"special":52},
+                "1112":{"special":52}
+            }
+        },
+        "MAP32":{
+            // Megasphere overlapping the yellow key. The level could use at least 1 guaranteed big health
+            "things":{
+                "498":{"dont_randomize": true}
+            }
+        }
+    },
+
+    "level_select":{
+        "defaults":{
+            "base":{
+                "x": 40,
+                "cursor": {"graphic": "M_SKULL1", "x": -30, "y": -11},
+                "map_name": {"display": "individual", "x": 10, "y": -5},
+                "keys": {"relative_to": "map-name-right", "x": 3, "y": 2, "spacing_x": 12},
+                "checks": {"relative_to": "keys-last", "x": 8, "y": 2}
+            },
+            "e3":{ "defaults": "base", "x": 30 }
+        },
+        "episodes":[
+            {
+                "background_image": "INTERPIC",
+                "maps":[
+                    { "y":  15, "map_name": {"graphic": "CWILV00"} },
+                    { "y":  32, "map_name": {"graphic": "CWILV01"} },
+                    { "y":  49, "map_name": {"graphic": "CWILV02"} },
+                    { "y":  66, "map_name": {"graphic": "CWILV03"} },
+                    { "y":  83, "map_name": {"graphic": "CWILV04"} },
+                    { "y": 100, "map_name": {"graphic": "CWILV05"} },
+                    { "y": 117, "map_name": {"graphic": "CWILV06"} },
+                    { "y": 134, "map_name": {"graphic": "CWILV07"} },
+                    { "y": 151, "map_name": {"graphic": "CWILV08"} },
+                    { "y": 168, "map_name": {"graphic": "CWILV09"} },
+                    { "y": 185, "map_name": {"graphic": "CWILV10"} }
+                ]
+            },
+            {
+                "background_image": "INTERPIC",
+                "maps":[
+                    { "y":  15, "map_name": {"graphic": "CWILV11"} },
+                    { "y":  36, "map_name": {"graphic": "CWILV12"} },
+                    { "y":  57, "map_name": {"graphic": "CWILV13"} },
+                    { "y":  78, "map_name": {"graphic": "CWILV14"} },
+                    { "y":  99, "map_name": {"graphic": "CWILV15"} },
+                    { "y": 120, "map_name": {"graphic": "CWILV16"} },
+                    { "y": 141, "map_name": {"graphic": "CWILV17"} },
+                    { "y": 162, "map_name": {"graphic": "CWILV18"} },
+                    { "y": 183, "map_name": {"graphic": "CWILV19"} }
+                ]
+            },
+            {
+                "defaults": "e3",
+                "background_image": "INTERPIC",
+                "maps":[
+                    { "y":  15, "map_name": {"graphic": "CWILV20"} },
+                    { "y":  33, "map_name": {"graphic": "CWILV21"}, "keys": {"x": 1}, "checks":{"x": 8} },
+                    { "y":  51, "map_name": {"graphic": "CWILV22"} },
+                    { "y":  69, "map_name": {"graphic": "CWILV23"} },
+                    { "y":  87, "map_name": {"graphic": "CWILV24"}, "keys": {"x": -58, "y": 13}, "checks":{"x": 8} },
+                    { "y": 105, "map_name": {"graphic": "CWILV25"} },
+                    { "y": 123, "map_name": {"graphic": "CWILV26"} },
+                    { "y": 141, "map_name": {"graphic": "CWILV27"} },
+                    { "y": 159, "map_name": {"graphic": "CWILV28"}, "keys": {"x": 1}, "checks":{"x": 7} },
+                    { "y": 177, "map_name": {"graphic": "CWILV29"} }
+                ]
+            },
+            {
+                "background_image": "BOSSBACK",
+                "maps":[
+                    { "x": 80, "y": 90, "map_name": {"graphic": "CWILV30"} },
+                    { "x": 87, "y": 110, "map_name": {"graphic": "CWILV31"} }
+                ]
+            }
+        ]
+    }
+}

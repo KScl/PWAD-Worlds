@@ -16,6 +16,7 @@ __pycache__
 # Exclude games and data for games that are part of core
 # (these are included in the ap_gen_tool repository)
 /games/core
+/games/compat
 /games/beta
 /data/doom.data.json
 /data/doom2.data.json
@@ -24,5 +25,7 @@ __pycache__
 # Exclude copyrighted/commercial stuff no matter what.
 DOOM.WAD
 DOOM2.WAD
+PLUTONIA.WAD
+TNT.WAD
 HERETIC.WAD
 nerve.wad

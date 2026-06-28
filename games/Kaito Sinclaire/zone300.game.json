@@ -3,6 +3,7 @@
     "short_name": "zone300",
     "ap_name": "DOOM II - Zone 300",
     "ap_world_name": "doom2_zone300",
+    "authors": "Kaito Sinclaire",
 
 	"iwad": "DOOM2.WAD",
     "required_wads": "zone300.wad",
