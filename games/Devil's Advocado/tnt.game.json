@@ -1,9 +1,10 @@
 {
-    "full_name": "Final DOOM - TNT: Evilution",
+    "full_name": "Final DOOM (TNT: Evilution)",
     "short_name": "tnt",
-    "ap_name": "Final DOOM - TNT Evilution",
+    "ap_name": "Final DOOM (TNT Evilution)",
     "ap_world_name": "final_doom_tnt",
     "ap_class_name": "FinalDoomTNT",
+    "authors": "Devil's Advocado",
 
     "iwad": "TNT.WAD",
     "settings": {},
@@ -70,16 +71,7 @@
             {"name": "Invis as Trap"},
             {"name": "Capacity Upgrades"},
             {"name": "Custom Ammo Capacity"}
-        ],
-        "filler_item_weight":{
-            "Armor": 39,
-            "Mega Armor": 23,
-            "Berserk": 11,
-            "Invulnerability": 10,
-            "Partial invisibility": 18,
-            "Supercharge": 26,
-            "Megasphere": 7
-        }
+        ]
     },
 
     "map_tweaks":{
