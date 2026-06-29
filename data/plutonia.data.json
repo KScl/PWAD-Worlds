@@ -788,8 +788,8 @@
          "ep" : 0,
          "exit_rules" : {
             "connections" : [],
-            "x" : -3018,
-            "y" : 2686
+            "x" : -1973,
+            "y" : 3001
          },
          "locations" : [
             {
@@ -1073,17 +1073,17 @@
                      {
                         "requirements_and" : [],
                         "requirements_or" : [],
-                        "target_region" : -2
-                     },
-                     {
-                        "requirements_and" : [],
-                        "requirements_or" : [],
                         "target_region" : 1
                      },
                      {
                         "requirements_and" : [],
                         "requirements_or" : [],
                         "target_region" : 2
+                     },
+                     {
+                        "requirements_and" : [],
+                        "requirements_or" : [],
+                        "target_region" : 5
                      }
                   ],
                   "x" : -1972,
@@ -1097,9 +1097,6 @@
                   98,
                   138,
                   139,
-                  144,
-                  145,
-                  149,
                   150,
                   151,
                   152,
@@ -1134,14 +1131,30 @@
                      {
                         "requirements_and" : [],
                         "requirements_or" : [],
-                        "target_region" : -2
+                        "target_region" : 5
                      }
                   ],
-                  "x" : -3019,
-                  "y" : 1740
+                  "x" : -4378,
+                  "y" : 2367
                },
                "sectors" : [],
                "tint" : [ 0, 1, 0, 1 ]
+            },
+            {
+               "name" : "Exit Platform",
+               "rules" : {
+                  "connections" : [
+                     {
+                        "requirements_and" : [],
+                        "requirements_or" : [],
+                        "target_region" : -2
+                     }
+                  ],
+                  "x" : -1972,
+                  "y" : 2369
+               },
+               "sectors" : [ 144, 145, 149 ],
+               "tint" : [ 1, 0, 1, 1 ]
             }
          ],
          "world_rules" : {
@@ -3527,7 +3540,7 @@
                   "y" : -25
                },
                "sectors" : [ 60 ],
-               "tint" : [ 0, 1, 0, 1 ]
+               "tint" : [ 0, 1, 0.49803921580314636, 1 ]
             },
             {
                "name" : "Press Switch",
@@ -4946,8 +4959,8 @@
          "ep" : 1,
          "exit_rules" : {
             "connections" : [],
-            "x" : -3426,
-            "y" : 792
+            "x" : -3476,
+            "y" : 826
          },
          "locations" : [
             {
@@ -5040,9 +5053,9 @@
                         "target_region" : 1
                      },
                      {
-                        "requirements_and" : [ -1, -2 ],
+                        "requirements_and" : [ -2 ],
                         "requirements_or" : [],
-                        "target_region" : 4
+                        "target_region" : 5
                      }
                   ],
                   "x" : -3476,
@@ -5153,6 +5166,21 @@
                         "requirements_and" : [ 5 ],
                         "requirements_or" : [],
                         "target_region" : 2
+                     },
+                     {
+                        "requirements_and" : [ -3 ],
+                        "requirements_or" : [],
+                        "target_region" : 3
+                     },
+                     {
+                        "requirements_and" : [ 38 ],
+                        "requirements_or" : [],
+                        "target_region" : 4
+                     },
+                     {
+                        "requirements_and" : [ -2 ],
+                        "requirements_or" : [],
+                        "target_region" : 6
                      }
                   ],
                   "x" : -5056,
@@ -5174,6 +5202,100 @@
                   130,
                   131,
                   132,
+                  160
+               ],
+               "tint" : [ 1, 0, 0, 1 ]
+            },
+            {
+               "name" : "Blue",
+               "rules" : {
+                  "connections" : [
+                     {
+                        "requirements_and" : [],
+                        "requirements_or" : [],
+                        "target_region" : 0
+                     },
+                     {
+                        "requirements_and" : [],
+                        "requirements_or" : [],
+                        "target_region" : -2
+                     },
+                     {
+                        "requirements_and" : [ -3 ],
+                        "requirements_or" : [],
+                        "target_region" : 3
+                     }
+                  ],
+                  "x" : -3477,
+                  "y" : -375
+               },
+               "sectors" : [
+                  122,
+                  161,
+                  162,
+                  163,
+                  165,
+                  166,
+                  167,
+                  168,
+                  169,
+                  170,
+                  171,
+                  172,
+                  173,
+                  174,
+                  175,
+                  176,
+                  178,
+                  179,
+                  180,
+                  181,
+                  182,
+                  183,
+                  184
+               ],
+               "tint" : [ 0, 0, 1, 1 ]
+            },
+            {
+               "name" : "Railing",
+               "rules" : {
+                  "connections" : [
+                     {
+                        "requirements_and" : [ -3 ],
+                        "requirements_or" : [],
+                        "target_region" : 1
+                     },
+                     {
+                        "requirements_and" : [ -3 ],
+                        "requirements_or" : [],
+                        "target_region" : 2
+                     },
+                     {
+                        "requirements_and" : [],
+                        "requirements_or" : [],
+                        "target_region" : 0
+                     }
+                  ],
+                  "x" : -5055,
+                  "y" : 819
+               },
+               "sectors" : [ 3 ],
+               "tint" : [ 0, 1, 0.49803921580314636, 1 ]
+            },
+            {
+               "name" : "Red Balcony",
+               "rules" : {
+                  "connections" : [
+                     {
+                        "requirements_and" : [],
+                        "requirements_or" : [],
+                        "target_region" : 1
+                     }
+                  ],
+                  "x" : -6546,
+                  "y" : -1329
+               },
+               "sectors" : [
                   136,
                   137,
                   138,
@@ -5196,81 +5318,38 @@
                   155,
                   157,
                   158,
-                  159,
-                  160
+                  159
                ],
-               "tint" : [ 1, 0, 0, 1 ]
+               "tint" : [ 0.49803921580314636, 0, 0, 1 ]
             },
             {
-               "name" : "Blue",
+               "name" : "Run Past Bars",
                "rules" : {
                   "connections" : [
                      {
                         "requirements_and" : [],
                         "requirements_or" : [],
-                        "target_region" : 0
-                     },
-                     {
-                        "requirements_and" : [],
-                        "requirements_or" : [],
-                        "target_region" : 3
+                        "target_region" : 1
                      }
                   ],
-                  "x" : -5058,
-                  "y" : -351
+                  "x" : -5056,
+                  "y" : -2219
                },
-               "sectors" : [
-                  161,
-                  162,
-                  163,
-                  165,
-                  166,
-                  169,
-                  170,
-                  171,
-                  172,
-                  173,
-                  175,
-                  176,
-                  178,
-                  179,
-                  180
-               ],
-               "tint" : [ 0, 0, 1, 1 ]
+               "sectors" : [],
+               "tint" : [ 0, 1, 0, 1 ]
             },
             {
-               "name" : "Exit Platform",
+               "name" : "Window Jump",
                "rules" : {
                   "connections" : [
                      {
                         "requirements_and" : [],
                         "requirements_or" : [],
-                        "target_region" : -2
-                     },
-                     {
-                        "requirements_and" : [],
-                        "requirements_or" : [],
-                        "target_region" : 0
+                        "target_region" : 4
                      }
                   ],
-                  "x" : -5057,
-                  "y" : 794
-               },
-               "sectors" : [ 122, 167, 168, 174, 181, 182, 183, 184 ],
-               "tint" : [ 1, 0, 1, 1 ]
-            },
-            {
-               "name" : "Vile Jump",
-               "rules" : {
-                  "connections" : [
-                     {
-                        "requirements_and" : [],
-                        "requirements_or" : [],
-                        "target_region" : 3
-                     }
-                  ],
-                  "x" : -3471,
-                  "y" : -195
+                  "x" : -6546,
+                  "y" : -2232
                },
                "sectors" : [],
                "tint" : [ 0, 1, 0, 1 ]

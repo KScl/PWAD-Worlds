@@ -4,7 +4,7 @@
     "ap_name": "Final DOOM (Plutonia)",
     "ap_world_name": "final_doom_plutonia",
     "ap_class_name": "FinalDoomPlutonia",
-    "authors": "GrendelKeeper",
+    "authors": ["GrendelKeeper", "Kaito Sinclaire"],
 
     "iwad": "PLUTONIA.WAD",
     "optional_wads": "plutmidi.wad",
@@ -74,7 +74,7 @@
             {"name": "Custom Ammo Capacity"}
         ]
     },
-
+    
     "game_info":{
         "pausepic":"TITLEPIC"
     },
@@ -157,12 +157,6 @@
         "MAP15":{
             // The hub teleporter needs to be in a reachable position
             "hub":{"x":289, "y":-351, "angle":180}
-        },
-        "MAP18":{
-            // Don't randomize an arch-vile to make sure the player can vile jump to the exit platform with pro or extreme tricks enabled
-            "things":{
-                "83":{"dont_randomize": true}
-            }
         },
         "MAP21":{
             // Requiring the player to play through most of the level before getting back would be unreasonable for an episode opener
