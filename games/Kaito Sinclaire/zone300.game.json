@@ -122,6 +122,16 @@
         "MAP24":{
             // Move the hub so it doesn't get propped up on the ledge when the secret lift moves.
             "hub":{"x":-312, "y":504}
+        },
+
+        // Den of Torture (MAP29)
+        "MAP29":{
+            // Two Arch-Viles that spawn on all difficulties need to remain unrandomized
+            // for trick logic considerations.
+            "things":{
+                "61":{"dont_randomize": true}, // Pro logic (near exit)
+                "62":{"dont_randomize": true}  // Extreme logic (before blue door)
+            }
         }
     }
 }
