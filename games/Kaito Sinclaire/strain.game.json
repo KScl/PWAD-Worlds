@@ -65,12 +65,14 @@
 
     "world_info": {
         "description":[
-            "STRAIN is a 32-level PWAD for Doom II, released in 1997 by the Alpha Dog Alliance."
+            "STRAIN is a 32-level PWAD for Doom II, released in 1997 by the Alpha Dog Alliance.",
+            "It features a revised list of monsters (including some new additions), slight tweaks",
+            "to early-game weapons, and two new weapons: the NFG and the Psychic blaster."
         ],
         "hooks":{
             "generate_early":[
                 "# Place Maintenance's yellow key early if soloing with insufficient tricks",
-                "if self.solo_episode(3) and self.options.trick_difficulty.value < 1:",
+                "if self.solo_episode(3) and self.options.trick_difficulty.value < 2:",
                 "    self.multiworld.early_items[self.player]['Maintenance (MAP21) - Yellow keycard'] = 1"
             ]
         },
@@ -170,10 +172,10 @@
             "CRUSHER,FLOOR_RROCK04,CEILING_MFLR8_2": "%YOU% flipped the wrong switch."
         },
         "monsters": {
-            // Zombieman, Shotgunner, Imp, Class II Imp, Chaingunner
-            "small": [3004, 9, 3001, 68, 65],
-            // Skinless Demon, Holobot, Invis. Holobot, Doppelganger, Cacodemon, Polydrone, BFG Zombieman
-            "medium": [3002, 71, 66, 3006, 3005, 7, 58],
+            // Zombieman, Shotgunner, Imp, Class II Imp, Chaingunner, BFG Zombieman
+            "small": [3004, 9, 3001, 68, 65, 58],
+            // Skinless Demon, Holobot, Invis. Holobot, Doppelganger, Cacodemon, Polydrone
+            "medium": [3002, 71, 66, 3006, 3005, 7],
             // Hell Knight, Baron of Hell, Arch-Vile, Minister of Hate, Demon Lord
             "big": [69, 3003, 64, 16, 67]
         }
@@ -192,7 +194,14 @@
                 "5":{"special":0},
 
                 // Require blue key to advance the map early on, as anti-softlock
-                "845":{"special":133}
+                "845":{"special":133},
+
+                // We need to change how one of the ending floor raise triggers resolves
+                // so that we can't skip it if we already have the Blue Key available.
+                "1137":{"special":130,"tag":18},
+                "415":{"special":130,"tag":18},
+                "924":{"special":0},
+                "289":{"special":0}
             },
             "sectors":{
                 // Open the backup key from the start.
@@ -398,46 +407,49 @@
         // Boss (MAP30)
         "MAP30":{
             "things":{
-                // Angle the player start better, since we're skipping the lift.
-                "0": {"angle": 135}
-            },
-            "sectors":{
-                // Skip the lift, have it pre-lowered.
-                "49": {"floor": 0}
-            },
-            "linedefs":{
-                // Fix all teleporters to go to consistent locations.
-                // We do this to quarter the total check count.
-                "42":{"tag":23},
-                "519":{"tag":37},
-                "578":{"tag":37},
-                "585":{"tag":37},
-                "703":{"tag":37},
-                "832":{"tag":37},
-                "834":{"tag":37},
-                "835":{"tag":37},
-                "849":{"tag":37},
-                "852":{"tag":37},
-                "908":{"tag":23},
-                "915":{"tag":23},
-                "916":{"tag":23},
-                "917":{"tag":23},
-                "918":{"tag":23},
-                "932":{"tag":37},
-                "933":{"tag":37},
-                "934":{"tag":37},
-                "939":{"tag":37},
-                "940":{"tag":37},
-                "942":{"tag":37},
-                "947":{"tag":37},
-                "948":{"tag":37},
-                "950":{"tag":37},
-                "955":{"tag":37},
-                "957":{"tag":37},
-                "958":{"tag":37},
-                "964":{"tag":37},
-                "965":{"tag":37},
-                "966":{"tag":37}
+                // Make backpacks in the safe area spawn as normal items.
+                "5": {"dont_randomize": true},
+                "6": {"dont_randomize": true},
+                "139": {"dont_randomize": true},
+                "140": {"dont_randomize": true},
+                "145": {"dont_randomize": true},
+                "150": {"dont_randomize": true},
+                "151": {"dont_randomize": true},
+                "152": {"dont_randomize": true},
+                "155": {"dont_randomize": true},
+                "156": {"dont_randomize": true},
+                "157": {"dont_randomize": true},
+                "162": {"dont_randomize": true},
+                "167": {"dont_randomize": true},
+                "168": {"dont_randomize": true},
+                "188": {"dont_randomize": true},
+                "190": {"dont_randomize": true},
+                "192": {"dont_randomize": true},
+                "193": {"dont_randomize": true},
+                "213": {"dont_randomize": true},
+                "214": {"dont_randomize": true},
+                "219": {"dont_randomize": true},
+                "224": {"dont_randomize": true},
+                "225": {"dont_randomize": true},
+                "226": {"dont_randomize": true},
+                "229": {"dont_randomize": true},
+                "230": {"dont_randomize": true},
+                "231": {"dont_randomize": true},
+                "236": {"dont_randomize": true},
+                "241": {"dont_randomize": true},
+                "242": {"dont_randomize": true},
+                "262": {"dont_randomize": true},
+                "264": {"dont_randomize": true},
+
+                // Make powerups on lifts in the central area spawn as normal items.
+                "90": {"dont_randomize": true},
+                "91": {"dont_randomize": true},
+                "92": {"dont_randomize": true},
+                "93": {"dont_randomize": true},
+                "94": {"dont_randomize": true},
+                "95": {"dont_randomize": true},
+                "96": {"dont_randomize": true},
+                "97": {"dont_randomize": true}
             }
         },
 
@@ -445,6 +457,14 @@
         "MAP31":{
             // Move the hub out of the way of the door behind it.
             "hub":{"x":148,"y":-292}
+        },
+
+        // Super-Secret (MAP32)
+        "MAP32":{
+            "things":{
+                // Keep an early Mega Armor available for the player.
+                "394": {"dont_randomize": true}
+            }
         }
     },
     "level_select":{
