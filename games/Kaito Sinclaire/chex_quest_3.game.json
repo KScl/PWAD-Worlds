@@ -8,11 +8,29 @@
 
     "iwad": "chex3v.wad",
     "included_wads": "extra_wads/chex3/Chex3_Extras.wad",
-    "settings": {},
+    "settings": {
+        "extended_names": true
+    },
+
+    "rename_lumps":{
+        "chex3v.wad":{
+            // Replace some graphics with their widescreen variants
+            "TITLE_WS": "TITLEPIC",
+            "HELP_WS":  "HELP",
+            "HELP1_WS": "HELP1",
+            "HELP2_WS": "HELP2",
+            "CREDI_WS": "CREDIT",
+            "STBAR_WS": "STBAR",
+            "ENDPI_WS": "ENDPIC",
+            "VICTO_WS": "VICTORY2",
+            "PFUB1_WS": "PFUB1",
+            "PFUB2_WS": "PFUB2"
+        }
+    },
 
     "episodes": [
         {
-            "name": "Chex Quest 1", "maps": [
+            "name": "Chex Quest 1: Rescue on Bazoik", "maps": [
                 {"lump": "E1M9", "name": "Landing Zone (CQ1M1)"},
                 {"lump": "E1M4", "name": "Storage Facility (CQ1M2)"},
                 {"lump": "E1M5", "name": "Laboratory (CQ1M3)"},
@@ -21,7 +39,7 @@
             ]
         },
         {
-            "name": "Chex Quest 2", "maps": [
+            "name": "Chex Quest 2: Terror in Chex City", "maps": [
                 {"lump": "E2M1", "name": "Spaceport (CQ2M1)"},
                 {"lump": "E2M9", "name": "Cinema (CQ2M2)"},
                 {"lump": "E2M6", "name": "Chex Museum (CQ2M3)"},
@@ -30,7 +48,7 @@
             ]
         },
         {
-            "name": "Chex Quest 3", "maps": [
+            "name": "Chex Quest 3: Invasion!", "maps": [
                 {"lump": "E3M1", "name": "Central Command (CQ3M1)"},
                 {"lump": "E3M2", "name": "United Cereals (CQ3M2)"},
                 {"lump": "E3M9", "name": "Villa Chex (CQ3M3)"},
@@ -41,6 +59,19 @@
     ],
 
     "world_info":{
+        "description":[
+            "Chex Quest is a first-person zorcher released by Digital Cafe in 1997.",
+            "A family-friendly reskin of Doom, it involves sending the invading Flemoids back to their",
+            "home dimension through five levels. It would later be followed up by Chex Quest 2 within",
+            "the same year, featuring some Flemoid reskins and five new levels.",
+            "",
+            "In 2008, former Digital Cafe members would again get together and create Chex Quest 3,",
+            "featuring five brand new levels along with remastered versions of Chex Quest 1 and 2.",
+            "Chex Quest 3 would later be rereleased officially by General Mills in 2019.",
+            "",
+            "This world uses the Chex Quest 3: Vanilla Edition backport and allows playing through",
+            "all three games, either separately or combined together into one randomizer."
+        ],
         "world_options":[
             {
                 "name": "Difficulty",
@@ -50,7 +81,7 @@
                     {"full_name": "Not so sticky", "description":"Lesser number or strength of Flemoids, and more pickups.", "aliases": ["hntr"]},
                     {"full_name": "Gobs of goo", "description":"The default skill. Balanced Flemoids and pickups.", "aliases": ["hmp"]},
                     {"full_name": "Extreme ooze", "description":"Greater number or strength of Flemoids, and less pickups.", "aliases": ["uv"]},
-                    {"full_name": "Super slimey!", "description":"Flemoids are faster and more aggressive.", "option_name": "super slimey", "aliases": ["nm"]}
+                    {"full_name": "Super slimey!", "description":"Flemoids are faster and more aggressive.", "option_name": "Super", "aliases": ["nightmare", "nm"]}
                 ]
             },
             {"name": "Start with Maps" },
@@ -67,6 +98,17 @@
             {"name": "Custom Ammo Capacity" }
         ],
         "hooks":{
+            "generate_early":[
+                "# Generation needs a clue-by-four to get out of solo CQ3 consistently.",
+                "# Narrow the range of possible starts to ones we know work.",
+                "if self.solo_episode(3):",
+                "    if self.random.random() < 2/3:",
+                "        self.multiworld.early_items[self.player][\"Central Command (CQ3M1) - Blue key\"] = 1",
+                "    else:",
+                "        self.multiworld.early_items[self.player][\"United Cereals (CQ3M2)\"] = 1",
+                "        self.multiworld.early_items[self.player][\"Large Zorcher\"] = 1",
+                "        self.multiworld.early_items[self.player][\"Rapid Zorcher\"] = 1"
+            ],
             "create_items":[
                 "if self.options.add_super_large_zorcher.value:",
                 "    slz_items = list(self.matching_items(doom_type=82).values())",
@@ -88,7 +130,8 @@
     },
 
     "game_info":{
-        "pausepic": "INTERPIC",
+        "pausepic": "BOSSB_WS",
+        "goalmenuflat": "FLAT14",
         "ammo": [
             {"name": "Mini Zorch", "max": 200},
             {"name": "Large Zorch", "max": 50},
@@ -143,6 +186,86 @@
     },
 
     "map_tweaks": {
+        // Caverns of Bazoik (E1M7 / CQ1M5)
+        "E1M7":{
+            // Hide the direct path to the exit from the automap.
+            // This is personal taste, but it skips so much of the level that we leave it in Basic logic only so that
+            // the keys aren't completely trivialized.
+            "linedefs":{
+                "1333": {"flags": 129},
+                "1334": {"flags": 132},
+                "1335": {"flags": 129},
+                "1336": {"flags": 145},
+                "1337": {"flags": 145},
+                "1338": {"flags": 129},
+                "1339": {"flags": 132},
+                "1340": {"flags": 129},
+                "1341": {"flags": 132},
+                "1342": {"flags": 129},
+                "1343": {"flags": 156},
+                "1346": {"flags": 129},
+                "1347": {"flags": 129},
+                "1348": {"flags": 132},
+                "1349": {"flags": 129},
+                "1350": {"flags": 132},
+                "1351": {"flags": 129},
+                "1352": {"flags": 129},
+                "1353": {"flags": 129},
+                "1354": {"flags": 129},
+                "1355": {"flags": 129},
+                "1356": {"flags": 129},
+                "1357": {"flags": 129},
+                "1358": {"flags": 129},
+                "1359": {"flags": 129},
+                "1360": {"flags": 129},
+                "1361": {"flags": 129},
+                "1362": {"flags": 132},
+                "1363": {"flags": 129},
+                "1364": {"flags": 129},
+                "1365": {"flags": 129},
+                "1366": {"flags": 132},
+                "1367": {"flags": 129},
+                "1368": {"flags": 129},
+                "1369": {"flags": 132},
+                "1370": {"flags": 129},
+                "1371": {"flags": 129},
+                "1372": {"flags": 132},
+                "1373": {"flags": 129},
+                "1374": {"flags": 129},
+                "1375": {"flags": 132},
+                "1376": {"flags": 129},
+                "1377": {"flags": 129},
+                "1378": {"flags": 132},
+                "1379": {"flags": 140},
+                "1380": {"flags": 129},
+                "1381": {"flags": 132},
+                "1382": {"flags": 132},
+                "1383": {"flags": 129},
+                "1384": {"flags": 129},
+                "1385": {"flags": 129},
+                "1386": {"flags": 129},
+                "1387": {"flags": 129},
+                "1388": {"flags": 129},
+                "1389": {"flags": 129},
+                "1390": {"flags": 129},
+                "1391": {"flags": 129},
+                "1392": {"flags": 132},
+                "1393": {"flags": 129},
+                "1394": {"flags": 132},
+                "1395": {"flags": 129},
+                "1396": {"flags": 129},
+                "1397": {"flags": 145},
+                "1398": {"flags": 145},
+                "1399": {"flags": 132},
+                "1400": {"flags": 129},
+                "1401": {"flags": 129},
+                "1402": {"flags": 132},
+                "1403": {"flags": 129},
+                "1404": {"flags": 129},
+                "1405": {"flags": 129}
+            }
+        },
+
         // Spaceport (E2M1 / CQ2M1)
         "E2M1":{
             // This map has no normal exit.
@@ -153,7 +276,10 @@
         "E2M6":{
             "linedefs":{
                 // Need to be able to escape from the blue section after teleporting from yellow.
-                "300": {"upper": "BIGDOOR1", "special": 1}
+                "300": {"special": 1}
+            },
+            "sidedefs":{
+                "459": {"upper": "BIGDOOR1"}
             }
         },
 
@@ -191,7 +317,7 @@
                 "x": 40,
                 "cursor": {"graphic": "M_SKULL1", "x": -32, "y": -10},
                 "map_name": {"display": "individual", "x": 10, "y": -5},
-                "keys": {"use_checkmark":true, "use_custom_gfx": true, "relative_to": "map-name-right", "x": 5, "y": 2, "spacing_x": 11},
+                "keys": {"use_checkmark":true, "use_custom_gfx": true, "relative_to": "map-name-right", "x": 5, "y": 2, "checkmark_x": -1, "checkmark_y": 1, "spacing_x": 10},
                 "checks": {"relative_to": "keys-last", "x": 8, "y": 2}
             }
         },
@@ -226,7 +352,7 @@
                     { "y": 126, "map_name": {"graphic": "WILV21"} },
                     { "y": 144, "map_name": {"graphic": "WILV28"} },
                     { "y": 162, "map_name": {"graphic": "WILV26"} },
-                    { "y": 180, "map_name": {"graphic": "WILV27"} }
+                    { "y": 180, "map_name": {"graphic": "WILV27"}, "keys": {"checkmark_x": 0, "spacing_x": 11} }
                 ]
             }
         ]

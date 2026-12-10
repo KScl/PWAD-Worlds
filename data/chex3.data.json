@@ -16,7 +16,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 64,
-               "name" : "",
+               "name" : "Bay 1 Secret",
                "unreachable" : false
             },
             {
@@ -24,7 +24,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 72,
-               "name" : "",
+               "name" : "Bay 1 Closet",
                "unreachable" : false
             },
             {
@@ -32,7 +32,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 90,
-               "name" : "",
+               "name" : "Bay 2+3 Connection Closet",
                "unreachable" : false
             },
             {
@@ -40,7 +40,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 98,
-               "name" : "",
+               "name" : "Hangar 2A Secret",
                "unreachable" : false
             },
             {
@@ -48,7 +48,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 115,
-               "name" : "",
+               "name" : "Slimed Portrait",
                "unreachable" : false
             }
          ],
@@ -313,7 +313,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 1,
-               "name" : "",
+               "name" : "Lower Level, Red Transport",
                "unreachable" : false
             },
             {
@@ -321,7 +321,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 6,
-               "name" : "",
+               "name" : "Upper Level, Warehouse Overlook",
                "unreachable" : false
             },
             {
@@ -329,7 +329,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 11,
-               "name" : "",
+               "name" : "Refrigerated Storage East, Upper",
                "unreachable" : false
             },
             {
@@ -337,7 +337,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 43,
-               "name" : "",
+               "name" : "Lower Level, Slime Pit",
                "unreachable" : false
             },
             {
@@ -345,7 +345,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 45,
-               "name" : "",
+               "name" : "Lower Level, Exit Gate",
                "unreachable" : false
             },
             {
@@ -353,7 +353,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 53,
-               "name" : "",
+               "name" : "Lower Level Access",
                "unreachable" : false
             },
             {
@@ -361,7 +361,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 63,
-               "name" : "",
+               "name" : "Refrigerated Storage East, Locked Closet",
                "unreachable" : false
             },
             {
@@ -369,7 +369,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 67,
-               "name" : "",
+               "name" : "Refrigerated Storage East, Upper",
                "unreachable" : false
             },
             {
@@ -377,7 +377,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 69,
-               "name" : "",
+               "name" : "Refrigerated Storage East, Power Lift",
                "unreachable" : false
             },
             {
@@ -385,7 +385,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 73,
-               "name" : "",
+               "name" : "Refrigerated Storage East, Upper",
                "unreachable" : false
             },
             {
@@ -393,7 +393,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 74,
-               "name" : "",
+               "name" : "Refrigerated Storage East, Upper",
                "unreachable" : false
             },
             {
@@ -401,7 +401,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 76,
-               "name" : "",
+               "name" : "Refrigerated Storage West, Upper",
                "unreachable" : false
             },
             {
@@ -409,7 +409,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 95,
-               "name" : "",
+               "name" : "Upper Level, West Crates",
                "unreachable" : false
             },
             {
@@ -417,7 +417,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 103,
-               "name" : "",
+               "name" : "Upper Level, Warehouse Overlook",
                "unreachable" : false
             },
             {
@@ -425,7 +425,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 108,
-               "name" : "",
+               "name" : "Upper Level, Southeast Crates",
                "unreachable" : false
             },
             {
@@ -433,7 +433,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 117,
-               "name" : "",
+               "name" : "Upper Level, East Crates",
                "unreachable" : false
             },
             {
@@ -441,7 +441,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 118,
-               "name" : "",
+               "name" : "Upper Level",
                "unreachable" : false
             },
             {
@@ -449,7 +449,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 125,
-               "name" : "",
+               "name" : "Refrigerated Storage West, Upper",
                "unreachable" : false
             },
             {
@@ -457,7 +457,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 126,
-               "name" : "",
+               "name" : "Refrigerated Storage West, Upper",
                "unreachable" : false
             },
             {
@@ -465,7 +465,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 127,
-               "name" : "",
+               "name" : "Refrigerated Storage West, Upper",
                "unreachable" : false
             },
             {
@@ -473,7 +473,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 146,
-               "name" : "",
+               "name" : "Refrigerated Storage West, Lower",
                "unreachable" : false
             },
             {
@@ -481,7 +481,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 147,
-               "name" : "",
+               "name" : "Refrigerated Storage West, Lower",
                "unreachable" : false
             },
             {
@@ -489,7 +489,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 150,
-               "name" : "",
+               "name" : "Refrigerated Storage West, Lower",
                "unreachable" : false
             },
             {
@@ -497,7 +497,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 164,
-               "name" : "",
+               "name" : "Central Warehouse",
                "unreachable" : false
             },
             {
@@ -505,7 +505,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 165,
-               "name" : "",
+               "name" : "Central Warehouse",
                "unreachable" : false
             },
             {
@@ -513,7 +513,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 167,
-               "name" : "",
+               "name" : "Central Warehouse",
                "unreachable" : false
             },
             {
@@ -521,7 +521,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 182,
-               "name" : "",
+               "name" : "Upper Level, East Crates",
                "unreachable" : false
             },
             {
@@ -529,7 +529,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 187,
-               "name" : "",
+               "name" : "Developers' Room",
                "unreachable" : false
             }
          ],
@@ -1012,7 +1012,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 1,
-               "name" : "",
+               "name" : "North Lab",
                "unreachable" : false
             },
             {
@@ -1020,7 +1020,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 2,
-               "name" : "",
+               "name" : "Slimed Room",
                "unreachable" : false
             },
             {
@@ -1028,7 +1028,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 4,
-               "name" : "",
+               "name" : "South Lab Storage",
                "unreachable" : false
             },
             {
@@ -1036,7 +1036,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 7,
-               "name" : "",
+               "name" : "Entrance, Behind Bookshelf",
                "unreachable" : false
             },
             {
@@ -1044,7 +1044,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 45,
-               "name" : "",
+               "name" : "Entrance",
                "unreachable" : false
             },
             {
@@ -1052,7 +1052,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 64,
-               "name" : "",
+               "name" : "Hub Room Vent",
                "unreachable" : false
             },
             {
@@ -1060,7 +1060,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 79,
-               "name" : "",
+               "name" : "Circular Test Room, Slime Pedestal",
                "unreachable" : false
             },
             {
@@ -1068,7 +1068,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 119,
-               "name" : "",
+               "name" : "Storage Area",
                "unreachable" : false
             },
             {
@@ -1076,7 +1076,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 172,
-               "name" : "",
+               "name" : "Hallway to North Lab",
                "unreachable" : false
             },
             {
@@ -1084,7 +1084,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 175,
-               "name" : "",
+               "name" : "South Lab",
                "unreachable" : false
             },
             {
@@ -1092,7 +1092,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 183,
-               "name" : "",
+               "name" : "South Lab",
                "unreachable" : false
             },
             {
@@ -1100,7 +1100,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 192,
-               "name" : "",
+               "name" : "South Lab, Behind Shelf",
                "unreachable" : false
             },
             {
@@ -1108,7 +1108,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 193,
-               "name" : "",
+               "name" : "South Lab, Behind Shelf",
                "unreachable" : false
             },
             {
@@ -1116,7 +1116,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 215,
-               "name" : "",
+               "name" : "Slime Pit",
                "unreachable" : false
             },
             {
@@ -1124,7 +1124,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 219,
-               "name" : "",
+               "name" : "Slimed Room",
                "unreachable" : false
             },
             {
@@ -1132,7 +1132,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 230,
-               "name" : "",
+               "name" : "Circular Test Room",
                "unreachable" : false
             }
          ],
@@ -1571,7 +1571,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 0,
-               "name" : "",
+               "name" : "Hydroponics Lab Closet",
                "unreachable" : false
             },
             {
@@ -1579,7 +1579,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 1,
-               "name" : "",
+               "name" : "Hydroponics Lab",
                "unreachable" : false
             },
             {
@@ -1587,7 +1587,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 21,
-               "name" : "",
+               "name" : "Stairway, Locked Closet",
                "unreachable" : false
             },
             {
@@ -1595,7 +1595,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 61,
-               "name" : "",
+               "name" : "Overgrown Vine Maze",
                "unreachable" : false
             },
             {
@@ -1603,7 +1603,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 80,
-               "name" : "",
+               "name" : "Overgrown Vine Maze",
                "unreachable" : false
             },
             {
@@ -1611,7 +1611,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 118,
-               "name" : "",
+               "name" : "Closet Between Floors",
                "unreachable" : false
             },
             {
@@ -1619,7 +1619,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 119,
-               "name" : "",
+               "name" : "Stairway",
                "unreachable" : false
             },
             {
@@ -1627,7 +1627,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 138,
-               "name" : "",
+               "name" : "Hydroponics Lab",
                "unreachable" : false
             },
             {
@@ -1635,7 +1635,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 140,
-               "name" : "",
+               "name" : "Hydroponics Lab",
                "unreachable" : false
             },
             {
@@ -1643,7 +1643,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 180,
-               "name" : "",
+               "name" : "Lower Floor",
                "unreachable" : false
             }
          ],
@@ -1909,7 +1909,7 @@
             "connections" : [
                {
                   "requirements_and" : [ 2002 ],
-                  "requirements_or" : [ 2001, 2003, 2004, 2006, 82 ],
+                  "requirements_or" : [ 2001, 2004, 2006, 82 ],
                   "target_region" : 0
                }
             ],
@@ -1924,8 +1924,8 @@
          "ep" : 0,
          "exit_rules" : {
             "connections" : [],
-            "x" : -5609,
-            "y" : -228
+            "x" : -5440,
+            "y" : 128
          },
          "locations" : [
             {
@@ -1933,7 +1933,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 4,
-               "name" : "",
+               "name" : "Opening Tunnel",
                "unreachable" : false
             },
             {
@@ -1941,7 +1941,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 7,
-               "name" : "",
+               "name" : "Center Mining Tunnel",
                "unreachable" : false
             },
             {
@@ -1949,7 +1949,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 8,
-               "name" : "",
+               "name" : "Center Mining Tunnel",
                "unreachable" : false
             },
             {
@@ -1957,7 +1957,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 17,
-               "name" : "",
+               "name" : "North Mining Tunnel",
                "unreachable" : false
             },
             {
@@ -1965,7 +1965,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 25,
-               "name" : "",
+               "name" : "Opening Tunnel",
                "unreachable" : false
             },
             {
@@ -1973,7 +1973,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 35,
-               "name" : "",
+               "name" : "Isolated Hall from North Tunnel",
                "unreachable" : false
             },
             {
@@ -1981,7 +1981,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 41,
-               "name" : "",
+               "name" : "North Mining Tunnel",
                "unreachable" : false
             },
             {
@@ -1989,7 +1989,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 42,
-               "name" : "",
+               "name" : "North Mining Tunnel",
                "unreachable" : false
             },
             {
@@ -1997,7 +1997,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 44,
-               "name" : "",
+               "name" : "Glowing Rock Room",
                "unreachable" : false
             },
             {
@@ -2005,7 +2005,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 45,
-               "name" : "",
+               "name" : "Glowing Rock Room",
                "unreachable" : false
             },
             {
@@ -2013,7 +2013,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 57,
-               "name" : "",
+               "name" : "Glowing Rock Room",
                "unreachable" : false
             },
             {
@@ -2021,7 +2021,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 58,
-               "name" : "",
+               "name" : "Center Mining Tunnel",
                "unreachable" : false
             },
             {
@@ -2029,7 +2029,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 59,
-               "name" : "",
+               "name" : "Isolated Hall from North Tunnel",
                "unreachable" : false
             },
             {
@@ -2037,7 +2037,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 69,
-               "name" : "",
+               "name" : "North Tunnel Terminus",
                "unreachable" : false
             },
             {
@@ -2045,7 +2045,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 73,
-               "name" : "",
+               "name" : "Path to Flembrane Room",
                "unreachable" : false
             },
             {
@@ -2053,7 +2053,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 98,
-               "name" : "",
+               "name" : "Flembrane Room, Large Door",
                "unreachable" : false
             },
             {
@@ -2061,7 +2061,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 99,
-               "name" : "",
+               "name" : "Flembrane Room, East Secret Caverns",
                "unreachable" : false
             },
             {
@@ -2069,7 +2069,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 100,
-               "name" : "",
+               "name" : "Flembrane Room, East Secret Caverns",
                "unreachable" : false
             },
             {
@@ -2077,7 +2077,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 103,
-               "name" : "",
+               "name" : "Flembrane Room, East Secret Caverns",
                "unreachable" : false
             },
             {
@@ -2085,7 +2085,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 123,
-               "name" : "",
+               "name" : "Flembrane Room, West Secret Caverns",
                "unreachable" : false
             },
             {
@@ -2093,7 +2093,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 125,
-               "name" : "",
+               "name" : "Flembrane Room, West Secret Caverns",
                "unreachable" : false
             },
             {
@@ -2101,7 +2101,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 155,
-               "name" : "",
+               "name" : "Flembrane Room, Behind Slimefall",
                "unreachable" : false
             },
             {
@@ -2109,7 +2109,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 292,
-               "name" : "",
+               "name" : "Dark Tunnel Secret",
                "unreachable" : false
             },
             {
@@ -2117,7 +2117,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 326,
-               "name" : "",
+               "name" : "Flembrane Room, Behind Slimefall",
                "unreachable" : false
             }
          ],
@@ -2127,11 +2127,6 @@
                "name" : "Main",
                "rules" : {
                   "connections" : [
-                     {
-                        "requirements_and" : [],
-                        "requirements_or" : [],
-                        "target_region" : -1
-                     },
                      {
                         "requirements_and" : [ -3 ],
                         "requirements_or" : [],
@@ -2146,14 +2141,17 @@
                         "requirements_and" : [ 5 ],
                         "requirements_or" : [],
                         "target_region" : 1
+                     },
+                     {
+                        "requirements_and" : [],
+                        "requirements_or" : [],
+                        "target_region" : 6
                      }
                   ],
-                  "x" : -4003,
-                  "y" : 1646
+                  "x" : -3968,
+                  "y" : 1792
                },
                "sectors" : [
-                  0,
-                  1,
                   2,
                   3,
                   4,
@@ -2203,9 +2201,6 @@
                   48,
                   49,
                   50,
-                  51,
-                  52,
-                  53,
                   55,
                   56,
                   57,
@@ -2219,19 +2214,12 @@
                   65,
                   66,
                   67,
-                  68,
                   69,
                   70,
                   71,
                   72,
                   73,
                   74,
-                  75,
-                  76,
-                  77,
-                  78,
-                  79,
-                  80,
                   82,
                   86,
                   87,
@@ -2271,18 +2259,6 @@
                   126,
                   127,
                   128,
-                  167,
-                  168,
-                  169,
-                  170,
-                  171,
-                  172,
-                  173,
-                  174,
-                  175,
-                  176,
-                  177,
-                  183,
                   185,
                   186,
                   206,
@@ -2290,9 +2266,6 @@
                   208,
                   209,
                   210,
-                  211,
-                  212,
-                  213,
                   214,
                   215,
                   216,
@@ -2324,12 +2297,6 @@
                   247,
                   248,
                   249,
-                  250,
-                  251,
-                  252,
-                  253,
-                  254,
-                  256,
                   257,
                   258,
                   259,
@@ -2340,7 +2307,6 @@
                   264,
                   265,
                   306,
-                  312,
                   315,
                   316
                ],
@@ -2361,8 +2327,8 @@
                         "target_region" : 0
                      }
                   ],
-                  "x" : -4004,
-                  "y" : 2670
+                  "x" : -3968,
+                  "y" : 2624
                },
                "sectors" : [
                   54,
@@ -2395,8 +2361,8 @@
                         "target_region" : 1
                      }
                   ],
-                  "x" : -2368,
-                  "y" : 2672
+                  "x" : -5440,
+                  "y" : 2624
                },
                "sectors" : [ 98, 99, 100, 101, 129 ],
                "tint" : [ 1, 1, 0, 1 ]
@@ -2411,8 +2377,8 @@
                         "target_region" : 5
                      }
                   ],
-                  "x" : -4003,
-                  "y" : 680
+                  "x" : -3968,
+                  "y" : 960
                },
                "sectors" : [
                   111,
@@ -2486,8 +2452,8 @@
                         "target_region" : 5
                      }
                   ],
-                  "x" : -5609,
-                  "y" : 1648
+                  "x" : -5440,
+                  "y" : 1792
                },
                "sectors" : [
                   187,
@@ -2522,8 +2488,8 @@
                         "target_region" : -2
                      }
                   ],
-                  "x" : -5606,
-                  "y" : 678
+                  "x" : -5440,
+                  "y" : 960
                },
                "sectors" : [
                   149,
@@ -2552,18 +2518,76 @@
                   317
                ],
                "tint" : [ 0.20588243007659912, 1, 0, 1 ]
+            },
+            {
+               "name" : "Start",
+               "rules" : {
+                  "connections" : [
+                     {
+                        "requirements_and" : [ 2002, 2004 ],
+                        "requirements_or" : [ 2003, 2001, 82 ],
+                        "target_region" : 0
+                     },
+                     {
+                        "requirements_and" : [],
+                        "requirements_or" : [],
+                        "target_region" : -1
+                     }
+                  ],
+                  "x" : -2304,
+                  "y" : 1792
+               },
+               "sectors" : [
+                  0,
+                  1,
+                  51,
+                  52,
+                  53,
+                  68,
+                  75,
+                  76,
+                  77,
+                  78,
+                  79,
+                  80,
+                  167,
+                  168,
+                  169,
+                  170,
+                  171,
+                  172,
+                  173,
+                  174,
+                  175,
+                  176,
+                  177,
+                  183,
+                  184,
+                  211,
+                  212,
+                  213,
+                  250,
+                  251,
+                  252,
+                  253,
+                  254,
+                  255,
+                  256,
+                  312
+               ],
+               "tint" : [ 0, 1, 1, 1 ]
             }
          ],
          "world_rules" : {
             "connections" : [
                {
-                  "requirements_and" : [ 2002, 2003, 2001 ],
-                  "requirements_or" : [ 82, 2006, 2004 ],
-                  "target_region" : 0
+                  "requirements_and" : [],
+                  "requirements_or" : [],
+                  "target_region" : 6
                }
             ],
-            "x" : -2149,
-            "y" : 1648
+            "x" : -2304,
+            "y" : 2624
          }
       },
       {
@@ -2573,8 +2597,8 @@
          "ep" : 1,
          "exit_rules" : {
             "connections" : [],
-            "x" : -6133,
-            "y" : 2903
+            "x" : -6080,
+            "y" : 2688
          },
          "locations" : [
             {
@@ -2582,7 +2606,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 7,
-               "name" : "",
+               "name" : "South Storage Halls",
                "unreachable" : false
             },
             {
@@ -2590,7 +2614,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 18,
-               "name" : "",
+               "name" : "Diner",
                "unreachable" : false
             },
             {
@@ -2598,7 +2622,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 19,
-               "name" : "",
+               "name" : "Behind \"Scenic Bazoik\" Poster",
                "unreachable" : false
             },
             {
@@ -2606,7 +2630,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 20,
-               "name" : "",
+               "name" : "Behind \"Scenic Bazoik\" Poster",
                "unreachable" : false
             },
             {
@@ -2614,7 +2638,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 21,
-               "name" : "",
+               "name" : "Behind \"Scenic Bazoik\" Poster",
                "unreachable" : false
             },
             {
@@ -2622,7 +2646,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 24,
-               "name" : "",
+               "name" : "North Spaceport, Power Lift",
                "unreachable" : false
             },
             {
@@ -2630,7 +2654,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 26,
-               "name" : "",
+               "name" : "North Spaceport, Upper Floor",
                "unreachable" : false
             },
             {
@@ -2638,7 +2662,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 27,
-               "name" : "",
+               "name" : "North Spaceport, Upper Floor",
                "unreachable" : false
             },
             {
@@ -2646,7 +2670,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 63,
-               "name" : "",
+               "name" : "Diner",
                "unreachable" : false
             },
             {
@@ -2654,7 +2678,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 65,
-               "name" : "",
+               "name" : "Diner Vent",
                "unreachable" : false
             },
             {
@@ -2662,7 +2686,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 66,
-               "name" : "",
+               "name" : "Storage Area Vent",
                "unreachable" : false
             },
             {
@@ -2670,7 +2694,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 97,
-               "name" : "",
+               "name" : "Storage Area",
                "unreachable" : false
             },
             {
@@ -2678,7 +2702,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 98,
-               "name" : "",
+               "name" : "Storage Area",
                "unreachable" : false
             },
             {
@@ -2686,7 +2710,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 99,
-               "name" : "",
+               "name" : "East Hallway",
                "unreachable" : false
             },
             {
@@ -2694,7 +2718,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 114,
-               "name" : "",
+               "name" : "South Storage Halls",
                "unreachable" : false
             }
          ],
@@ -2718,10 +2742,15 @@
                         "requirements_and" : [ 13 ],
                         "requirements_or" : [],
                         "target_region" : 2
+                     },
+                     {
+                        "requirements_and" : [ -2 ],
+                        "requirements_or" : [],
+                        "target_region" : 3
                      }
                   ],
-                  "x" : -6152,
-                  "y" : 1056
+                  "x" : -6080,
+                  "y" : 1152
                },
                "sectors" : [
                   0,
@@ -2831,10 +2860,15 @@
                         "requirements_and" : [],
                         "requirements_or" : [],
                         "target_region" : 0
+                     },
+                     {
+                        "requirements_and" : [],
+                        "requirements_or" : [],
+                        "target_region" : 3
                      }
                   ],
-                  "x" : -7817,
-                  "y" : 1060
+                  "x" : -7488,
+                  "y" : 1152
                },
                "sectors" : [
                   6,
@@ -2868,7 +2902,6 @@
                   80,
                   81,
                   86,
-                  89,
                   107,
                   108,
                   109,
@@ -2891,8 +2924,8 @@
                         "target_region" : 0
                      }
                   ],
-                  "x" : -6146,
-                  "y" : 2077
+                  "x" : -6080,
+                  "y" : 1920
                },
                "sectors" : [
                   8,
@@ -2926,6 +2959,16 @@
                   154
                ],
                "tint" : [ 1, 0, 0, 1 ]
+            },
+            {
+               "name" : "Grabbable Blue",
+               "rules" : {
+                  "connections" : [],
+                  "x" : -7488,
+                  "y" : 1920
+               },
+               "sectors" : [ 89 ],
+               "tint" : [ 0, 1, 1, 1 ]
             }
          ],
          "world_rules" : {
@@ -2936,8 +2979,8 @@
                   "target_region" : 0
                }
             ],
-            "x" : -6152,
-            "y" : -144
+            "x" : -6080,
+            "y" : 384
          }
       },
       {
@@ -2956,7 +2999,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 1,
-               "name" : "",
+               "name" : "Back Alley Closet",
                "unreachable" : false
             },
             {
@@ -2964,7 +3007,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 35,
-               "name" : "",
+               "name" : "Cinema Street",
                "unreachable" : false
             },
             {
@@ -2972,7 +3015,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 42,
-               "name" : "",
+               "name" : "Rooftop",
                "unreachable" : false
             },
             {
@@ -2980,7 +3023,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 52,
-               "name" : "",
+               "name" : "Cinema Street",
                "unreachable" : false
             },
             {
@@ -2988,7 +3031,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 69,
-               "name" : "",
+               "name" : "Back Alley Office",
                "unreachable" : false
             },
             {
@@ -2996,7 +3039,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 70,
-               "name" : "",
+               "name" : "Ticket Booth",
                "unreachable" : false
             },
             {
@@ -3004,7 +3047,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 88,
-               "name" : "",
+               "name" : "Rooftop Vent",
                "unreachable" : false
             },
             {
@@ -3020,7 +3063,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 107,
-               "name" : "",
+               "name" : "Back Alley Office",
                "unreachable" : false
             },
             {
@@ -3028,7 +3071,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 109,
-               "name" : "",
+               "name" : "Back Alley Closet",
                "unreachable" : false
             },
             {
@@ -3036,7 +3079,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 111,
-               "name" : "",
+               "name" : "Blaster Cabinet",
                "unreachable" : false
             }
          ],
@@ -3399,7 +3442,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 1,
-               "name" : "",
+               "name" : "Chex Spoon",
                "unreachable" : false
             },
             {
@@ -3407,7 +3450,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 2,
-               "name" : "",
+               "name" : "Crate Maze",
                "unreachable" : false
             },
             {
@@ -3415,7 +3458,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 3,
-               "name" : "",
+               "name" : "Crate Maze",
                "unreachable" : false
             },
             {
@@ -3423,7 +3466,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 4,
-               "name" : "",
+               "name" : "Chex Ship Exhibit",
                "unreachable" : false
             },
             {
@@ -3431,7 +3474,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 5,
-               "name" : "",
+               "name" : "Switch Behind Painting",
                "unreachable" : false
             },
             {
@@ -3439,7 +3482,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 7,
-               "name" : "",
+               "name" : "Crate Maze, Transport Room",
                "unreachable" : false
             },
             {
@@ -3447,7 +3490,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 20,
-               "name" : "",
+               "name" : "Hedge Maze",
                "unreachable" : false
             },
             {
@@ -3455,7 +3498,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 25,
-               "name" : "",
+               "name" : "Hedge Maze",
                "unreachable" : false
             },
             {
@@ -3463,7 +3506,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 31,
-               "name" : "",
+               "name" : "Hedge Maze",
                "unreachable" : false
             },
             {
@@ -3471,7 +3514,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 32,
-               "name" : "",
+               "name" : "Hedge Maze",
                "unreachable" : false
             },
             {
@@ -3479,7 +3522,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 35,
-               "name" : "",
+               "name" : "Outside of Hedge Maze",
                "unreachable" : false
             },
             {
@@ -3487,7 +3530,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 76,
-               "name" : "",
+               "name" : "Entrance",
                "unreachable" : false
             },
             {
@@ -3495,7 +3538,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 89,
-               "name" : "",
+               "name" : "Stairway to Museum",
                "unreachable" : false
             },
             {
@@ -3503,7 +3546,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 90,
-               "name" : "",
+               "name" : "Switch Behind Painting",
                "unreachable" : false
             },
             {
@@ -3511,7 +3554,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 91,
-               "name" : "",
+               "name" : "Chex Ship Exhibit",
                "unreachable" : false
             },
             {
@@ -3519,7 +3562,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 92,
-               "name" : "",
+               "name" : "Crate Maze",
                "unreachable" : false
             },
             {
@@ -3527,7 +3570,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 93,
-               "name" : "",
+               "name" : "Dinosaur Exhibit",
                "unreachable" : false
             },
             {
@@ -3535,7 +3578,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 109,
-               "name" : "",
+               "name" : "Entrance",
                "unreachable" : false
             },
             {
@@ -3543,7 +3586,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 110,
-               "name" : "",
+               "name" : "Chex Spoon",
                "unreachable" : false
             },
             {
@@ -3845,7 +3888,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 1,
-               "name" : "",
+               "name" : "High-Rise Apartments, Balcony",
                "unreachable" : false
             },
             {
@@ -3853,7 +3896,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 4,
-               "name" : "",
+               "name" : "Storage Building",
                "unreachable" : false
             },
             {
@@ -3861,7 +3904,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 5,
-               "name" : "",
+               "name" : "Federal Building",
                "unreachable" : false
             },
             {
@@ -3869,7 +3912,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 25,
-               "name" : "",
+               "name" : "Front Street Sewers",
                "unreachable" : false
             },
             {
@@ -3877,7 +3920,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 26,
-               "name" : "",
+               "name" : "Center Building, Fake Wall Near Broken Window",
                "unreachable" : false
             },
             {
@@ -3885,7 +3928,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 27,
-               "name" : "",
+               "name" : "High-Rise Apartments",
                "unreachable" : false
             },
             {
@@ -3893,7 +3936,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 30,
-               "name" : "",
+               "name" : "Center Building",
                "unreachable" : false
             },
             {
@@ -3901,7 +3944,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 31,
-               "name" : "",
+               "name" : "Front Street Sewers",
                "unreachable" : false
             },
             {
@@ -3909,7 +3952,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 33,
-               "name" : "",
+               "name" : "Federal Building",
                "unreachable" : false
             },
             {
@@ -3917,7 +3960,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 36,
-               "name" : "",
+               "name" : "Storage Building",
                "unreachable" : false
             },
             {
@@ -3925,7 +3968,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 37,
-               "name" : "",
+               "name" : "Ending Street Sewers",
                "unreachable" : false
             },
             {
@@ -3933,7 +3976,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 38,
-               "name" : "",
+               "name" : "Ending Street Sewers",
                "unreachable" : false
             },
             {
@@ -3941,7 +3984,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 39,
-               "name" : "",
+               "name" : "High-Rise Apartments, Balcony",
                "unreachable" : false
             },
             {
@@ -3949,7 +3992,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 51,
-               "name" : "",
+               "name" : "Ending Street",
                "unreachable" : false
             },
             {
@@ -3957,7 +4000,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 69,
-               "name" : "",
+               "name" : "High-Rise Apartments, Power Lift",
                "unreachable" : false
             },
             {
@@ -3965,7 +4008,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 114,
-               "name" : "",
+               "name" : "Federal Street Sewers",
                "unreachable" : false
             },
             {
@@ -3973,7 +4016,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 115,
-               "name" : "",
+               "name" : "Federal Street",
                "unreachable" : false
             },
             {
@@ -3981,7 +4024,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 117,
-               "name" : "",
+               "name" : "Condominiums Entrance",
                "unreachable" : false
             },
             {
@@ -3989,7 +4032,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 135,
-               "name" : "",
+               "name" : "Storage Building, Transport Room",
                "unreachable" : false
             },
             {
@@ -3997,7 +4040,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 145,
-               "name" : "",
+               "name" : "Storage Building, Blocked Window",
                "unreachable" : false
             }
          ],
@@ -4238,7 +4281,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 1,
-               "name" : "",
+               "name" : "South Sewer",
                "unreachable" : false
             },
             {
@@ -4246,7 +4289,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 2,
-               "name" : "",
+               "name" : "Maintenance Tunnels",
                "unreachable" : false
             },
             {
@@ -4254,7 +4297,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 3,
-               "name" : "",
+               "name" : "Arena Access Vent",
                "unreachable" : false
             },
             {
@@ -4262,7 +4305,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 4,
-               "name" : "",
+               "name" : "Maintenance Tunnel Access",
                "unreachable" : false
             },
             {
@@ -4270,7 +4313,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 26,
-               "name" : "",
+               "name" : "Secret Code Room",
                "unreachable" : false
             },
             {
@@ -4278,7 +4321,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 48,
-               "name" : "",
+               "name" : "Maintenance Tunnels",
                "unreachable" : false
             },
             {
@@ -4286,7 +4329,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 50,
-               "name" : "",
+               "name" : "Maintenance Tunnels",
                "unreachable" : false
             },
             {
@@ -4294,7 +4337,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 68,
-               "name" : "",
+               "name" : "Entrance",
                "unreachable" : false
             },
             {
@@ -4302,7 +4345,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 82,
-               "name" : "",
+               "name" : "South Gate Switch Access",
                "unreachable" : false
             },
             {
@@ -4310,7 +4353,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 157,
-               "name" : "",
+               "name" : "South Sewer, Low Clearance",
                "unreachable" : false
             },
             {
@@ -4318,7 +4361,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 158,
-               "name" : "",
+               "name" : "South Sewer",
                "unreachable" : false
             },
             {
@@ -4326,7 +4369,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 159,
-               "name" : "",
+               "name" : "South Sewer, Near Return Lift",
                "unreachable" : false
             },
             {
@@ -4334,7 +4377,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 168,
-               "name" : "",
+               "name" : "North Sewer",
                "unreachable" : false
             },
             {
@@ -4342,7 +4385,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 169,
-               "name" : "",
+               "name" : "South Sewer, Between Gates",
                "unreachable" : false
             },
             {
@@ -4350,7 +4393,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 171,
-               "name" : "",
+               "name" : "North Sewer, Near Gates",
                "unreachable" : false
             },
             {
@@ -4358,7 +4401,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 172,
-               "name" : "",
+               "name" : "North Sewer",
                "unreachable" : false
             },
             {
@@ -4366,7 +4409,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 173,
-               "name" : "",
+               "name" : "North Sewer",
                "unreachable" : false
             },
             {
@@ -4374,7 +4417,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 178,
-               "name" : "",
+               "name" : "South Sewer",
                "unreachable" : false
             },
             {
@@ -4382,7 +4425,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 179,
-               "name" : "",
+               "name" : "Arena Access Vent",
                "unreachable" : false
             },
             {
@@ -4390,7 +4433,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 180,
-               "name" : "",
+               "name" : "Arena Access",
                "unreachable" : false
             },
             {
@@ -4398,7 +4441,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 183,
-               "name" : "",
+               "name" : "Arena Access",
                "unreachable" : false
             },
             {
@@ -4406,7 +4449,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 185,
-               "name" : "",
+               "name" : "South Gate Switch",
                "unreachable" : false
             }
          ],
@@ -4796,7 +4839,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 1,
-               "name" : "",
+               "name" : "Central Command, Basement",
                "unreachable" : false
             },
             {
@@ -4804,7 +4847,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 19,
-               "name" : "",
+               "name" : "Central Command, Lower Balcony",
                "unreachable" : false
             },
             {
@@ -4812,7 +4855,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 20,
-               "name" : "",
+               "name" : "Stellar Cartography",
                "unreachable" : false
             },
             {
@@ -4820,7 +4863,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 33,
-               "name" : "",
+               "name" : "Stellar Cartography, Vent Secret",
                "unreachable" : false
             },
             {
@@ -4828,7 +4871,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 34,
-               "name" : "",
+               "name" : "Observation Lounge",
                "unreachable" : false
             },
             {
@@ -4836,7 +4879,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 64,
-               "name" : "",
+               "name" : "Central Command",
                "unreachable" : false
             },
             {
@@ -4844,7 +4887,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 73,
-               "name" : "",
+               "name" : "Transport to Stellar Cartography",
                "unreachable" : false
             },
             {
@@ -4852,7 +4895,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 79,
-               "name" : "",
+               "name" : "Central Command",
                "unreachable" : false
             },
             {
@@ -4860,7 +4903,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 83,
-               "name" : "",
+               "name" : "Meeting Room",
                "unreachable" : false
             },
             {
@@ -4868,7 +4911,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 84,
-               "name" : "",
+               "name" : "Stellar Cartography",
                "unreachable" : false
             },
             {
@@ -4876,7 +4919,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 135,
-               "name" : "",
+               "name" : "Meeting Room, Behind the Curtain",
                "unreachable" : false
             },
             {
@@ -4884,7 +4927,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 137,
-               "name" : "",
+               "name" : "Airlock Terminal",
                "unreachable" : false
             },
             {
@@ -4892,7 +4935,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 145,
-               "name" : "",
+               "name" : "Observation Lounge",
                "unreachable" : false
             }
          ],
@@ -4909,7 +4952,7 @@
                      },
                      {
                         "requirements_and" : [ 5 ],
-                        "requirements_or" : [ 2001, 82 ],
+                        "requirements_or" : [],
                         "target_region" : 1
                      }
                   ],
@@ -5059,7 +5102,7 @@
                   "connections" : [
                      {
                         "requirements_and" : [ 13 ],
-                        "requirements_or" : [],
+                        "requirements_or" : [ 2001, 82, 2002 ],
                         "target_region" : 3
                      },
                      {
@@ -5240,7 +5283,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 15,
-               "name" : "",
+               "name" : "Outer Garden, Balcony",
                "unreachable" : false
             },
             {
@@ -5248,7 +5291,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 16,
-               "name" : "",
+               "name" : "Outer Garden",
                "unreachable" : false
             },
             {
@@ -5256,7 +5299,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 17,
-               "name" : "",
+               "name" : "Outer Garden",
                "unreachable" : false
             },
             {
@@ -5264,7 +5307,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 18,
-               "name" : "",
+               "name" : "Outer Garden",
                "unreachable" : false
             },
             {
@@ -5272,7 +5315,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 19,
-               "name" : "",
+               "name" : "Outer Garden",
                "unreachable" : false
             },
             {
@@ -5280,7 +5323,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 42,
-               "name" : "",
+               "name" : "Foyer",
                "unreachable" : false
             },
             {
@@ -5288,7 +5331,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 49,
-               "name" : "",
+               "name" : "Foyer",
                "unreachable" : false
             },
             {
@@ -5296,7 +5339,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 124,
-               "name" : "",
+               "name" : "Chex Metro Train",
                "unreachable" : false
             },
             {
@@ -5304,7 +5347,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 161,
-               "name" : "",
+               "name" : "Behind Lockers",
                "unreachable" : false
             },
             {
@@ -5312,7 +5355,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 171,
-               "name" : "",
+               "name" : "Back Office",
                "unreachable" : false
             },
             {
@@ -5320,7 +5363,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 174,
-               "name" : "",
+               "name" : "Outer Garden, Balcony",
                "unreachable" : false
             },
             {
@@ -5328,7 +5371,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 197,
-               "name" : "",
+               "name" : "Meeting Room Vent",
                "unreachable" : false
             },
             {
@@ -5336,7 +5379,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 210,
-               "name" : "",
+               "name" : "Foyer",
                "unreachable" : false
             },
             {
@@ -5344,7 +5387,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 219,
-               "name" : "",
+               "name" : "Storage Room",
                "unreachable" : false
             },
             {
@@ -5352,7 +5395,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 228,
-               "name" : "",
+               "name" : "Meeting Room",
                "unreachable" : false
             }
          ],
@@ -5806,8 +5849,8 @@
          "world_rules" : {
             "connections" : [
                {
-                  "requirements_and" : [ 2003, 2001 ],
-                  "requirements_or" : [ 2002, 82, 2004 ],
+                  "requirements_and" : [ 2002 ],
+                  "requirements_or" : [ 82, 2004, 2001 ],
                   "target_region" : 0
                }
             ],
@@ -5831,7 +5874,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 3,
-               "name" : "",
+               "name" : "Backstreets",
                "unreachable" : false
             },
             {
@@ -5839,7 +5882,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 38,
-               "name" : "",
+               "name" : "Vineyard Balconies, Eastmost",
                "unreachable" : false
             },
             {
@@ -5847,7 +5890,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 39,
-               "name" : "",
+               "name" : "Vineyard Balconies, Eastmost",
                "unreachable" : false
             },
             {
@@ -5855,7 +5898,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 40,
-               "name" : "",
+               "name" : "Vineyard Balconies, Westmost",
                "unreachable" : false
             },
             {
@@ -5863,7 +5906,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 42,
-               "name" : "",
+               "name" : "Vineyard Maze",
                "unreachable" : false
             },
             {
@@ -5871,7 +5914,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 52,
-               "name" : "",
+               "name" : "Chex Metro Station",
                "unreachable" : false
             },
             {
@@ -5879,7 +5922,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 53,
-               "name" : "",
+               "name" : "Chex Metro Station",
                "unreachable" : false
             },
             {
@@ -5887,7 +5930,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 203,
-               "name" : "",
+               "name" : "Backstreets Gate Room",
                "unreachable" : false
             },
             {
@@ -5895,7 +5938,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 219,
-               "name" : "",
+               "name" : "Vineyard Balconies, Center",
                "unreachable" : false
             },
             {
@@ -5903,7 +5946,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 220,
-               "name" : "",
+               "name" : "Vineyard Balconies, Center",
                "unreachable" : false
             }
          ],
@@ -6295,8 +6338,8 @@
          "world_rules" : {
             "connections" : [
                {
-                  "requirements_and" : [ 2004, 2001, 2002 ],
-                  "requirements_or" : [ 2003, 82, 2006 ],
+                  "requirements_and" : [ 2004, 2002 ],
+                  "requirements_or" : [ 82, 2006, 2001 ],
                   "target_region" : 0
                }
             ],
@@ -6311,8 +6354,8 @@
          "ep" : 2,
          "exit_rules" : {
             "connections" : [],
-            "x" : -4510,
-            "y" : -3417
+            "x" : -4480,
+            "y" : -2816
          },
          "locations" : [
             {
@@ -6320,7 +6363,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 2,
-               "name" : "",
+               "name" : "Lodge",
                "unreachable" : false
             },
             {
@@ -6328,7 +6371,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 7,
-               "name" : "",
+               "name" : "Lodge, Basement",
                "unreachable" : false
             },
             {
@@ -6336,7 +6379,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 105,
-               "name" : "",
+               "name" : "Cavern near Meteor Site",
                "unreachable" : false
             },
             {
@@ -6344,7 +6387,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 130,
-               "name" : "",
+               "name" : "Lake Ridge",
                "unreachable" : false
             },
             {
@@ -6352,7 +6395,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 138,
-               "name" : "",
+               "name" : "Waterfall, Base",
                "unreachable" : false
             },
             {
@@ -6360,7 +6403,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 139,
-               "name" : "",
+               "name" : "Slimy Crater",
                "unreachable" : false
             },
             {
@@ -6368,7 +6411,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 145,
-               "name" : "",
+               "name" : "South Valley Ridge",
                "unreachable" : false
             },
             {
@@ -6376,7 +6419,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 156,
-               "name" : "",
+               "name" : "North Loghouse",
                "unreachable" : false
             },
             {
@@ -6384,7 +6427,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 177,
-               "name" : "",
+               "name" : "Lodge",
                "unreachable" : false
             },
             {
@@ -6392,7 +6435,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 194,
-               "name" : "",
+               "name" : "North Loghouse, Behind Clock",
                "unreachable" : false
             },
             {
@@ -6400,7 +6443,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 246,
-               "name" : "",
+               "name" : "Hole in South Loghouse",
                "unreachable" : false
             },
             {
@@ -6408,7 +6451,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 253,
-               "name" : "",
+               "name" : "Start",
                "unreachable" : false
             },
             {
@@ -6416,7 +6459,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 269,
-               "name" : "",
+               "name" : "Waterfall, Top Behind Vines",
                "unreachable" : false
             },
             {
@@ -6424,7 +6467,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 294,
-               "name" : "",
+               "name" : "Slimy Crater",
                "unreachable" : false
             },
             {
@@ -6432,7 +6475,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 343,
-               "name" : "",
+               "name" : "Blue Loghouse Valley",
                "unreachable" : false
             },
             {
@@ -6440,7 +6483,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 361,
-               "name" : "",
+               "name" : "Lodge, Mine",
                "unreachable" : false
             }
          ],
@@ -6466,8 +6509,8 @@
                         "target_region" : 2
                      }
                   ],
-                  "x" : -4504,
-                  "y" : 469
+                  "x" : -4480,
+                  "y" : 512
                },
                "sectors" : [
                   13,
@@ -6552,8 +6595,8 @@
                         "target_region" : 0
                      }
                   ],
-                  "x" : -4510,
-                  "y" : -503
+                  "x" : -4480,
+                  "y" : -320
                },
                "sectors" : [
                   14,
@@ -6599,8 +6642,8 @@
                         "target_region" : 1
                      }
                   ],
-                  "x" : -6015,
-                  "y" : -500
+                  "x" : -5824,
+                  "y" : -320
                },
                "sectors" : [],
                "tint" : [ 0.058823466300964355, 1, 0, 1 ]
@@ -6620,8 +6663,8 @@
                         "target_region" : 1
                      }
                   ],
-                  "x" : -4513,
-                  "y" : -1510
+                  "x" : -4480,
+                  "y" : -1152
                },
                "sectors" : [
                   8,
@@ -6712,8 +6755,8 @@
                         "target_region" : 3
                      }
                   ],
-                  "x" : -4515,
-                  "y" : -2516
+                  "x" : -4480,
+                  "y" : -1984
                },
                "sectors" : [
                   0,
@@ -6824,13 +6867,13 @@
          "world_rules" : {
             "connections" : [
                {
-                  "requirements_and" : [ 2004, 2001, 2002, 2006 ],
-                  "requirements_or" : [ 82, 2003 ],
+                  "requirements_and" : [ 2004, 2001, 2002 ],
+                  "requirements_or" : [ 82, 2003, 2006 ],
                   "target_region" : 0
                }
             ],
-            "x" : -2177,
-            "y" : 476
+            "x" : -2560,
+            "y" : 512
          }
       },
       {
@@ -6849,7 +6892,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 12,
-               "name" : "",
+               "name" : "Cycloptis Pit, Upper Caverns",
                "unreachable" : false
             },
             {
@@ -6857,7 +6900,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 13,
-               "name" : "",
+               "name" : "Cycloptis Pit, Upper Caverns",
                "unreachable" : false
             },
             {
@@ -6865,7 +6908,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 52,
-               "name" : "",
+               "name" : "Flemoid Rest Quarters",
                "unreachable" : false
             },
             {
@@ -6873,7 +6916,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 55,
-               "name" : "",
+               "name" : "Flemoid Rest Quarters",
                "unreachable" : false
             },
             {
@@ -6881,7 +6924,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 76,
-               "name" : "",
+               "name" : "Start Tunnel",
                "unreachable" : false
             },
             {
@@ -6889,7 +6932,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 77,
-               "name" : "",
+               "name" : "Start Tunnel",
                "unreachable" : false
             },
             {
@@ -6897,7 +6940,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 97,
-               "name" : "",
+               "name" : "Lord Snotfolus's Balcony",
                "unreachable" : false
             },
             {
@@ -6905,7 +6948,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 98,
-               "name" : "",
+               "name" : "Lord Snotfolus's Balcony",
                "unreachable" : false
             },
             {
@@ -6913,7 +6956,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 103,
-               "name" : "",
+               "name" : "Inter-Dimensional Reactor",
                "unreachable" : false
             },
             {
@@ -6921,7 +6964,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 133,
-               "name" : "",
+               "name" : "Cycloptis Pit, Upper Caverns",
                "unreachable" : false
             },
             {
@@ -6929,7 +6972,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 142,
-               "name" : "",
+               "name" : "Lord Snotfolus's Lair",
                "unreachable" : false
             },
             {
@@ -6937,7 +6980,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 143,
-               "name" : "",
+               "name" : "Lord Snotfolus's Lair",
                "unreachable" : false
             },
             {
@@ -6945,7 +6988,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 144,
-               "name" : "",
+               "name" : "Lord Snotfolus's Lair",
                "unreachable" : false
             },
             {
@@ -6953,7 +6996,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 145,
-               "name" : "",
+               "name" : "Lord Snotfolus's Lair",
                "unreachable" : false
             },
             {
@@ -6961,7 +7004,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 158,
-               "name" : "",
+               "name" : "Lair Lock Switch",
                "unreachable" : false
             },
             {
@@ -6969,7 +7012,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 210,
-               "name" : "",
+               "name" : "Lair Hallway",
                "unreachable" : false
             },
             {
@@ -6977,7 +7020,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 211,
-               "name" : "",
+               "name" : "Lair Hallway",
                "unreachable" : false
             },
             {
@@ -6985,7 +7028,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 212,
-               "name" : "",
+               "name" : "Lair Hallway",
                "unreachable" : false
             },
             {
@@ -6993,7 +7036,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 213,
-               "name" : "",
+               "name" : "Lair Hallway",
                "unreachable" : false
             },
             {
@@ -7001,7 +7044,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 245,
-               "name" : "",
+               "name" : "Cycloptis Pit",
                "unreachable" : false
             },
             {
@@ -7009,7 +7052,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 248,
-               "name" : "",
+               "name" : "Cycloptis Pit",
                "unreachable" : false
             },
             {
@@ -7017,7 +7060,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 277,
-               "name" : "",
+               "name" : "Navigation Room",
                "unreachable" : false
             },
             {
@@ -7025,7 +7068,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 303,
-               "name" : "",
+               "name" : "Flemoid Rest Quarters",
                "unreachable" : false
             },
             {
@@ -7033,7 +7076,7 @@
                "death_logic" : false,
                "description" : "",
                "index" : 304,
-               "name" : "",
+               "name" : "Navigation Room, Flemoid Planet Secret",
                "unreachable" : false
             }
          ],
@@ -7057,7 +7100,7 @@
                   "x" : -7815,
                   "y" : 827
                },
-               "sectors" : [ 1 ],
+               "sectors" : [ 1, 201, 202, 203, 270, 271, 272, 273, 274, 275, 276 ],
                "tint" : [ 0, 1, 0.94117641448974609, 1 ]
             },
             {
@@ -7078,6 +7121,11 @@
                         "requirements_and" : [ 38 ],
                         "requirements_or" : [],
                         "target_region" : 4
+                     },
+                     {
+                        "requirements_and" : [],
+                        "requirements_or" : [],
+                        "target_region" : 0
                      }
                   ],
                   "x" : -7814,
@@ -7139,9 +7187,6 @@
                   64,
                   65,
                   101,
-                  201,
-                  202,
-                  203,
                   204,
                   205,
                   206,
@@ -7169,13 +7214,6 @@
                   267,
                   268,
                   269,
-                  270,
-                  271,
-                  272,
-                  273,
-                  274,
-                  275,
-                  276,
                   301,
                   302,
                   303,
@@ -7183,9 +7221,7 @@
                   305,
                   306,
                   307,
-                  308,
-                  329,
-                  330
+                  308
                ],
                "tint" : [ 1, 1, 1, 1 ]
             },
@@ -7481,6 +7517,8 @@
                   245,
                   320,
                   324,
+                  329,
+                  330,
                   332,
                   341,
                   342,
