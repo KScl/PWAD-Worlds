@@ -9,6 +9,9 @@
     "iwad": "PLUTONIA.WAD",
     "optional_wads": "plutmidi.wad",
     "included_wads": "extra_wads/plutonia/PlutoniaExtras.wad",
+    "settings": {
+        "extended_names": true
+    },
 
     "episodes": [
         {
@@ -80,16 +83,33 @@
     },
     
     "map_tweaks":{
+        "MAP01":{
+            // Don't randomize shotgunners in the first area to make the start of a seed easier and faster
+            "things":{
+                "1":{"dont_randomize": true},
+                "2":{"dont_randomize": true},
+                "3":{"dont_randomize": true},
+                "4":{"dont_randomize": true},
+                "5":{"dont_randomize": true},
+                "6":{"dont_randomize": true}
+            }
+        },
         "MAP02":{
             // The hub teleporter needs to be in a reachable position
             "hub":{"x":320, "y":-160, "angle":180}
+        },
+        "MAP03":{
+            // Move the initial Backpack so the player wouldn't get it immediately when spawning in
+            "things":{
+                "179":{"x": 448}
+            }
         },
         "MAP04":{
             // The hub teleporter needs to be in a reachable position
             "hub":{"x":-128, "y":0, "angle":90},
             // A teleporter from the blue area leads to a hell noble closet in the yellow area
             "linedefs":{
-                // Place a switch to allow opening the closet from inside and still allow the noble to teleport normally
+                // Place a switch to allow opening the closet from inside and still allow the monster to teleport normally
                 "287":{"special":112, "tag":2}
             },
             "sidedefs":{
@@ -133,6 +153,21 @@
             // The hub teleporter needs to be in a reachable position
             "hub":{"x":192, "y":-896}
         },
+        "MAP12":{
+            // Don't randomize imps in the opening room to make the start of a seed easier
+            "things":{
+                "37":{"dont_randomize": true},
+                "38":{"dont_randomize": true},
+                "39":{"dont_randomize": true},
+                "40":{"dont_randomize": true},
+                "41":{"dont_randomize": true},
+                "42":{"dont_randomize": true}
+            },
+            // A very edge case extreme logic softlock. Have the yellow exit area door be openable from inside
+            "linedefs":{
+                "821":{"special": 118, "tag": 18}
+            }
+        },
         "MAP13":{
             // Make it possible to reopen the door back to the hub after the yellow key ambush
             "linedefs":{
@@ -154,16 +189,36 @@
                 "178":{"special": 86, "tag": 1}
             }
         },
+        "MAP14":{
+            // A ground enemy stuck in the blood well could make grabbing the Supercharge too dangerous
+            "things":{
+                "14":{"flying_enemies_only": true}
+            }
+        },
         "MAP15":{
             // The hub teleporter needs to be in a reachable position
             "hub":{"x":289, "y":-351, "angle":180}
+        },
+        "MAP19":{
+            // The SSG and an Armor overlap, but are present on all difficulties. Keep both, but space them out
+            "things":{
+                "236":{"x": -1248},
+                "266":{"x": -1184}
+            }
+        },
+        "MAP20":{
+            // Prevent possible softlocks if the player goes through the level from the yellow door side
+            "linedefs":{
+                "879":{"special": 130, "tag": 11},
+                "764":{"special":  36, "tag":  8}
+            }
         },
         "MAP21":{
             // Requiring the player to play through most of the level before getting back would be unreasonable for an episode opener
             // Raise the initial platforms to allow going back to the hub immediately and turn the middle pillar into a lift
             "sectors":{
-                "12":{"floor": 80, "tag": 16},
-                "11":{"floor": 64}
+                "12":{"floor": 88, "tag": 16, "floor_pic": "STEP1"},
+                "11":{"floor": 80}
             },
             "linedefs":{
                 "137":{"special": 62, "tag": 16},
@@ -173,10 +228,18 @@
             },
             "sidedefs":{
                 // Textures for the lift pillar
-                "198":{"lower": "SUPPORT3"},
-                "199":{"lower": "SUPPORT3"},
-                "200":{"lower": "SUPPORT3"},
-                "201":{"lower": "SUPPORT3"}
+                "198":{"lower": "SUPPORT2"},
+                "199":{"lower": "SUPPORT2"},
+                "200":{"lower": "SUPPORT2"},
+                "201":{"lower": "SUPPORT2"}
+            },
+            // Slightly rotate the angles of some of the monsters near the starting position to make the start of a seed easier
+            "things":{
+                "82":{"angle": 180},
+                "83":{"angle": 135},
+                "84":{"angle": 135},
+                "181":{"angle": 0},
+                "21":{"angle": 135}
             }
         },
         "MAP22":{
@@ -198,6 +261,12 @@
                 "459":{"middle": "DOORSTOP"}
             }
         },
+        "MAP23":{
+            // Prevent a possible softlock if the player tries to pick up the Plasma Gun when coming in through the yellow door
+            "linedefs":{
+                "743":{"special": 130, "tag": 3}
+            }
+        },
         "MAP25":{
             // Turn the teleport pad in the final area into a teleporter back to the starting area
             "things":{
@@ -213,24 +282,41 @@
                 "937":{"special":97, "tag":35}
             }
         },
+        "MAP29":{
+            // The closet with the switch that lowers the red bars is opened by a walkover linedef and the red key is not used at all
+            // Have that closet actually require the red key and remove the walkover line action
+            "linedefs":{
+                "1751":{"special":135, "tag":17},
+                "1306":{"special":  0, "tag": 0},
+                // The door sides were not lower unpegged
+                "1805":{"flags":17},
+                "1809":{"flags":17}
+            },
+            // Texture for the new red door
+            "sidedefs":{
+                "790":{"upper": "DOORRED2", "x": 0}
+            },
+            // Move the initial Backpack so the player wouldn't get it immediately when spawning in
+            "things":{
+                "139":{"x": 2320, "y": 224}
+            }
+        },
         "MAP30":{
             // Don't randomize the initial Megasphere to make the Icon fight easier
+            // Move the initial Backpack so the player wouldn't get it immediately when spawning in
             "things":{
-                "9":{"dont_randomize": true}
+                "9":{"dont_randomize": true},
+                "59":{"x": -3872}
             }
         },
         "MAP31":{
-            // The level has no regular exit. Turn the secret exit into a normal one
-            "linedefs":{
-                "1109":{"special":52},
-                "1110":{"special":52},
-                "1111":{"special":52},
-                "1112":{"special":52}
-            }
+            // The level has no regular exit
+            "metadata": {"allow_secret_exits": true}
         },
         "MAP32":{
-            // Megasphere overlapping the yellow key. The level could use at least 1 guaranteed big health
+            // Don't randomize 2 of the Megaspheres to make the level easier with level resets
             "things":{
+                "9":{"dont_randomize": true},
                 "498":{"dont_randomize": true}
             }
         }
